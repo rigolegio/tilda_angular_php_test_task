@@ -27,6 +27,7 @@ php tasks/task_2.php
 To start a local development server, run:
 
 ```bash
+npm install
 ng serve
 ```
 To start a local backend, run:
