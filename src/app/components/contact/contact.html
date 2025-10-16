@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Chimpanzini Bananini</title>
+</head>
+<body>
+    <div class="header-phone">
+        <a class="logo" href="#">
+            <img src="logo.svg" alt="Логотип компании Chimpanzini Bananini" class="round_logo">
+        </a>
+        <a href="tel: {{this.user_phone}}" class="phone-number">
+            {{this.user_phone}}
+        </a>
+        <div class="city-info">{{this.user_city}}</div>
+        <div class="header-text">
+            <p>CHIMPANZINI BANANINI</p>
+        </div>
+    </div>
+
+    <header>
+    </header>
+
+    <div class="container">
+        <main>
+            <h1>КОНТАКТЫ</h1>
+            <div class="contacts_data">
+
+                <div *ngIf="this.user_city_located == 'false'">
+                    <h3>Мы определили, что ваш город - {{this.user_city}} </h3>
+                    <h3>К сожалению, у нас нет представительства в этом городе.</h3>
+                    <h3>Позвоните в наш головной офис в г. {{this.default_city}}</h3>
+                </div>
+                <div *ngIf="this.user_city_located == 'true'">
+                    <h3>Мы определили, что ваш город - {{this.user_city}}</h3>
+                </div>
+
+                <p>Телефон: {{this.user_phone}}
+                <p>Адрес: ул. Рандомная, д. 1</p>
+                <p>Часы работы: пн-пт 9:00-18:00</p>
+            </div>
+
+            <div><p>Палитра, конечно, вырвиглазная, но гугл сказал, что очень популярная. В конце концов, кто мы такие, чтобы спорить с гуглом?</p></div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-phone">
+                <a href="tel: {{this.user_phone}}" class="phone-number">
+                    {{this.user_phone}}
+                </a>
+                <div class="city-info">{{this.user_city}}</div>
+            
+                <p>&copy; 2025 Сайт компании Chimpanzini Bananini. Все права защищены. </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+html,
+body {
+    font-family: Arial, sans-serif;
+    --primary: #228B22;
+    --secondary: #32CD32;
+    --light: #ADFF2F;
+    --dark: #006400;
+    --accent: #7CFC00;
+}
+
+.header-phone {
+    text-align: right;
+    background-color: var(--primary);
+    color: white;
+    padding: 20px 20px 10px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-phone {
+    padding: 20px;
+    text-align: left;
+}
+
+.city-info-header {
+    padding: 5px 10px;
+    text-align: right;
+    font-size: 20px;
+}
+
+.city-info-footer {
+    padding: 5px 10px;
+    text-align: left;
+    font-size: 20px;
+}
+
+.phone-number {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer {
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+    right: 0; 
+    margin: 10px;
+    background-color: var(--primary);
+    color: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    padding-left: 30px;
+    width: 100px;
+    height: 100px; 
+}
+
+.round_logo {
+    border-radius: 25%;
+}
+
+.header-text {
+    font-size: 88px;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: var(--light);
+}
+
+.contacts_data {
+    background-color: var(--accent);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
